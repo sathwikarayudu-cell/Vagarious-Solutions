@@ -1,0 +1,14 @@
+.nav-link {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  outline: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: yellow;
+  text-decoration: underline;
+}
